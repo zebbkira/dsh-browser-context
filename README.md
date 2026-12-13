@@ -34,7 +34,7 @@ https://github.com/user-attachments/assets/722b8de1-d85e-4041-9df4-68483a9a7488
 
 ### 自己安装
 
-在 [v0.3.1 下载页](https://github.com/zebbkira/dsh-browser-context/releases/tag/v0.3.1) 下载 **dsh-browser-context-0.3.0.tgz**，它才是插件安装包，不是页面下方的 Source code 源码压缩包。
+在 [v0.3.1 下载页](https://github.com/zebbkira/dsh-browser-context/releases/tag/v0.3.1) 下载 **dsh-browser-context-0.3.1.tgz**，它才是插件安装包，不是页面下方的 Source code 源码压缩包。
 
 <details>
 <summary>展开手动安装命令</summary>
